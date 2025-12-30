@@ -68,8 +68,7 @@ Contributions are welcome! Feel free to fork this repository and submit a pull r
 
 ## 👤 Author
 
-**Mantossx**
+**DGL.**
 * GitHub: [@Mantossx](https://github.com/Mantossx)
 
 ---
-*Made with ❤️ and Electron.*
