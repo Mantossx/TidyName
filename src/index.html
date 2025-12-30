@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Renamer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Batch Renamer</h1>
+            <button id="themeBtn" class="theme-btn">🌙</button>
+        </div>
+        
+        <div class="form-group">
+            <label>Target Folder</label>
+            <div class="input-group">
+                <input type="text" id="folderPath" placeholder="No folder selected" readonly>
+                <button id="btnSelect" class="btn-icon">...</button>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Find Text</label>
+            <input type="text" id="findText" placeholder="e.g. _Copy or .backup">
+        </div>
+
+        <div class="form-group">
+            <label>Replace With</label>
+            <input type="text" id="replaceText" placeholder="Leave empty to remove text">
+        </div>
+
+        <button id="btnRun" class="btn-primary">Rename Files</button>
+        
+        <p id="status"></p>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
